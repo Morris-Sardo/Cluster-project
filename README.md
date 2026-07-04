@@ -1,2 +1,8 @@
 # Cluster-project
-This project impment simple Cluster Algorithm(KNN)
+# Setup Project 
+* import random
+* import math
+* matplotlib
+
+# Description
+This project implement simple Cluster Algorithm(KNN).
